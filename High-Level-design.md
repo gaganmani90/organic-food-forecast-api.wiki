@@ -89,3 +89,4 @@ This document outlines the **high-level design** for periodically scraping data 
 
 This design ensures **cost-effective scalability, automation, and reliability** for organic certification data scraping.
 
+# Serving API request
