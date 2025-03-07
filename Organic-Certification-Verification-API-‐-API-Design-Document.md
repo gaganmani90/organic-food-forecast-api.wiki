@@ -20,7 +20,7 @@ zip | string | (Optional) Filter by location
 <pre><code>GET /organic-stores?zip=110001
 </code></pre>
 <h4><strong>Example Response:</strong></h4>
-<pre><code>[
+<pre><code class="language-json">[
   {
     "store_name": "Fresh Organic Market",
     "location": "Connaught Place, Delhi",
