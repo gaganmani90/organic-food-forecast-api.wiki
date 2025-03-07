@@ -7,12 +7,14 @@ The Organic Certification Verification API aims to provide a structured, easy-to
 While India has established multiple organic certification bodies, accessing certification data remains a challenge:
 - **Government websites are not API-friendly**: Certification data is scattered across multiple platforms in static formats (HTML tables, PDFs), making it difficult for businesses to integrate into their platforms.
 - **Lack of real-time verification**: Users must manually check product certifications, leading to inefficiencies and trust issues.
+- **Consumers must manually check certifications through complex portals**: Currently, consumers need to visit different government websites, search for product or brand names, navigate through multiple pages, and manually download PDFs to verify organic certifications. This process is time-consuming, lacks real-time updates, and is not user-friendly.
 - **No automated search options**: Consumers and businesses cannot filter certified organic products based on brand, category, location (ZIP code, state, city), or certification status.
 - **Certification fraud concerns**: Many food products claim to be organic without proper verification, reducing consumer trust in organic food.
 
 ## Proposed Solution
 The API will:
-- **Provide real-time organic certification verification**: Users can enter a brand name, certification number, or product type to check certification validity.
+- **Provide real-time organic certification verification**: Users can enter a brand name, certification number, or product type to check certification validity instantly.
+- **Simplify verification for consumers**: Instead of manually searching government portals, users can enter a product name or scan a QR code to instantly verify certification status.
 - **Search by ZIP code, city, or state**: Businesses and consumers can locate organic-certified products or suppliers in their region.
 - **Enable bulk verification for businesses**: Online grocery platforms, retailers, and marketplaces can verify multiple products at scale.
 - **Offer JSON responses for easy integration**: Businesses can automate certification validation in their e-commerce platforms.
