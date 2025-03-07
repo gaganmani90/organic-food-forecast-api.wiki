@@ -1,4 +1,3 @@
-<html><head></head><body><h1>Organic Certification Verification API - API Design Document</h1>
 <h2>Overview</h2>
 <p>The Organic Certification Verification API provides users with an easy way to verify organic food product certifications in India. This API fetches certification data from official sources such as Jaivik Bharat (FSSAI), APEDA, and PGS-India.</p>
 <h2>API Endpoints</h2>
